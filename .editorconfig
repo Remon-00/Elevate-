@@ -1,0 +1,23 @@
+# Tell EditorConfig this is the root file
+root = true
+
+# Default settings for all files
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# For Markdown files, don't trim trailing spaces (مهم عشان الفورمات)
+[*.md]
+trim_trailing_whitespace = false
+
+# For JSON and YAML files
+[*.{json,yml,yaml}]
+indent_size = 2
+
+# For HTML, CSS, JS, TS
+[*.{html,css,js,ts}]
+indent_size = 2
